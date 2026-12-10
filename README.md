@@ -14,10 +14,10 @@
   <img src="https://www.gitskins.com/api/section/projects?username=ashvin21005&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F249396347%3Fv%3D4" alt="ashvin21005 projects visual" />
 </p>
 
-- [vaxtracks10](https://github.com/ashvin21005/vaxtracks10) · ★ 1 — VaxTrack is a web-based immunization tracking and vaccine inventory system for the City Health Offic
-- [library-system-](https://github.com/ashvin21005/library-system-) · ★ 0
-- [Alberca_Website](https://github.com/ashvin21005/Alberca_Website) · ★ 0
-- [tests](https://github.com/ashvin21005/tests) · ★ 0
+- [vaxtracks10](https://github.com/ashvin21005/vaxtracks10) · ★ 1 — VaxTrack is a web-based immunization tracking and vaccine inventory system for the City Health Office
+- [library-system-](https://github.com/ashvin21005/library-system-) · ★ 0 integrative Programming Project 
+- [Alberca_Website](https://github.com/ashvin21005/Alberca_Website) · ★ 0 - Personal Project 
+- [tests](https://github.com/ashvin21005/tests) · ★ 0 Deployment Testing 
 
 </details>
 
